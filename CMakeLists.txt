@@ -35,8 +35,8 @@ if(MLX_C_USE_SYSTEM_MLX)
 else()
   FetchContent_Declare(
     mlx
-    GIT_REPOSITORY "https://github.com/ml-explore/mlx.git"
-    GIT_TAG v0.32.4)
+    GIT_REPOSITORY "https://github.com/sawfwair/mlx.git"
+    GIT_TAG 692123e1a09037df5f32395b98e9f17eb36398cf)
   FetchContent_MakeAvailable(mlx)
 endif()
 
