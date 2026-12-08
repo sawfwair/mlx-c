@@ -36,7 +36,7 @@ else()
   FetchContent_Declare(
     mlx
     GIT_REPOSITORY "https://github.com/sawfwair/mlx.git"
-    GIT_TAG 692123e1a09037df5f32395b98e9f17eb36398cf)
+    GIT_TAG c121033d2c419e15e7e880f20f63d8acb5ecb277)
   FetchContent_MakeAvailable(mlx)
 endif()
 
