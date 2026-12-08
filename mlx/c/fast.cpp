@@ -8,6 +8,10 @@
 #include "mlx/c/private/mlx.h"
 #include "mlx/fast.h"
 
+extern "C" bool mlx_fast_set_affine_nax_on_generation_17(bool enabled) {
+  return mlx::core::fast::set_affine_nax_on_generation_17(enabled);
+}
+
 extern "C" int mlx_fast_cross_entropy(
     mlx_array* res,
     const mlx_array logits,
@@ -670,6 +674,7 @@ extern "C" int mlx_fast_scaled_dot_product_attention(
             mlx_array_get_(keys),
             mlx_array_get_(values),
             scale,
+            -1, // Preserve the existing no-window C API.
             std::string(mask_mode),
             (mask_arr.ctx ? std::make_optional(mlx_array_get_(mask_arr))
                           : std::nullopt),
